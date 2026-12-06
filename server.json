@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/llm-fallback-attempt-auditor",
+  "title": "LLM Fallback Attempt Auditor",
+  "description": "Audit model call attempts for fallback, retry, and reported-cost anomalies.",
+  "repository": {
+    "url": "https://github.com/gptenv/llm-fallback-attempt-auditor",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://llm-fallback-attempt-auditor.defcronyke.workers.dev/mcp"
+    }
+  ]
+}
