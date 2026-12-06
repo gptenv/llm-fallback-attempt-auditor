@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": { "email": "defcronyke@eternalvoid.net", "name": "Jeremy Carter" },
+  "description": "Audit AI model attempt records for fallback and retry cost-attribution issues.",
+  "extensions": { "com.openai": { "interface": {
+    "capabilities": ["MCP"],
+    "category": "Developer Tools",
+    "defaultPrompt": "Audit these model attempt records. Group them by logical request and show fallback, retry, duplicate-ID, and failed-attempt cost findings. Do not treat missing costs as zero.",
+    "developerName": "Jeremy Carter",
+    "displayName": "LLM Fallback Attempt Auditor",
+    "longDescription": "Audit up to 10 model call attempts for free. Group retries and provider routing by logical request, surface provider/model changes, sequence gaps, repeated IDs, multiple successes, and reported charges on failed attempts. It does not verify invoices or estimate costs, does not call model providers, and does not store submitted records.",
+    "shortDescription": "Audit model fallback attempts"
+  } } },
+  "name": "llm-fallback-attempt-auditor",
+  "version": "0.1.0"
+}

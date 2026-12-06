@@ -1,0 +1,17 @@
+{
+  "interface": {
+    "capabilities": ["MCP"],
+    "category": "Developer Tools",
+    "defaultPrompt": "Audit these model attempt records for retry and provider fallback issues. Keep missing costs unknown and explain each finding.",
+    "developerName": "Jeremy Carter",
+    "displayName": "LLM Fallback Attempt Auditor",
+    "longDescription": "Audit up to 10 model call attempts for free. Group retries and provider routing by logical request, surface provider/model changes, sequence gaps, repeated IDs, multiple successes, and reported charges on failed attempts. It does not verify invoices or estimate costs, does not call model providers, and does not store submitted records.",
+    "shortDescription": "Audit model fallback attempts"
+  },
+  "name": "llm-fallback-attempt-auditor",
+  "version": "0.1.0",
+  "description": "Audit AI model attempt records for fallback and retry cost-attribution issues.",
+  "author": { "name": "Jeremy Carter", "email": "defcronyke@eternalvoid.net" },
+  "keywords": [],
+  "mcpServers": "./.mcp.json"
+}
