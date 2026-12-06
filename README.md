@@ -61,6 +61,8 @@ POST the request JSON to `/v1/audit`. An unsigned request returns the exact x402
 
 The service processes input in memory, makes no model/API calls, retains no attempt rows, and does not accept prompts or generated content. Do not include secrets or customer-identifying data in IDs.
 
+See [market research and limitations](MARKET_RESEARCH.md) for the demand signals and competing products reviewed before launch.
+
 ## Local development
 
 ```sh
